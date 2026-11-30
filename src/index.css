@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #202124;
+  --color-industrial: #34383D;
+  --color-fire: #C9252C;
+  --color-fire-dark: #A61B21;
+  --color-canvas-light: #F4F5F6;
+  --color-muted: #858A90;
+
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #202124;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Accessible focus ring across all interactive elements */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #C9252C;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle architectural CAD grid background for technical capability blocks */
+.cad-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(32, 33, 36, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(32, 33, 36, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.cad-grid-bg-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

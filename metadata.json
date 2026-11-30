@@ -1,0 +1,8 @@
+{
+  "name": "VAN Fire Design Group",
+  "description": "VAN Fire Design Group provides fire protection design, sprinkler system layouts, hydraulic calculations, fire pump design, BIM coordination, and technical design services across the United States and Canada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
